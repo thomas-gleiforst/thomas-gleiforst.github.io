@@ -131,7 +131,8 @@ export const projects: Project[] = [
     description:
       "Full-stack productivity app for couples — shared budgeting, meal planning with auto-generated shopping lists, and a recipe library. Built with Next.js wrapped in Electron via Nextron, shipping the same codebase as both a web app and a native desktop app. Google OAuth, MongoDB Atlas persistence, and a built-in test-data mode let preview deployments run fully in-memory without touching production data or secrets, backed by automated daily database backups via GitHub Actions.",
     tech: ["Next.js", "Electron", "TypeScript", "MongoDB", "NextAuth", "Tailwind CSS", "Radix UI"],
-    visibility: "Private",
+    link: { label: "Visit site", href: "https://together-better.vercel.app/" },
+    visibility: "Live",
   },
   {
     name: "Foodie",
@@ -139,7 +140,8 @@ export const projects: Project[] = [
     description:
       "Ordering platform for a small-batch home bakery — weekly product drops with live inventory limits, a guided checkout and payment flow, and a recipe blog that can import recipes directly from a URL. Built with Next.js and Tailwind, backed by Vercel KV.",
     tech: ["Next.js", "TypeScript", "Vercel KV", "Tailwind CSS", "Radix UI"],
-    visibility: "Private",
+    link: { label: "Visit site", href: "https://www.thebubblyfoodie.com/order" },
+    visibility: "Live",
   },
   {
     name: "DnD Live",
